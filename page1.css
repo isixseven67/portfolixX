@@ -1143,7 +1143,7 @@ width: 85%;
 }
 footer.down{
     width: 99vw;
-    height: 100vh;
+    height: 120vh;
     display: flex;
     justify-content: center;
     background-color: black;
@@ -1189,7 +1189,7 @@ footer.down{
     width: 100%;
     display: flex;
     justify-content: center;
-    height: 110vh;
+    height: 70vh;
 }
 .left_section_down{
     width: 60%;
@@ -1301,4 +1301,42 @@ footer.down{
     justify-content: space-between;
     height: 32vh;
     flex-direction: column;
+}
+.three_ssilka{
+    width: 10vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    height: 47vh;
+
+}
+.three_ssilka ul{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    height: 32vh;
+    flex-direction: column;
+}
+.img_down_ssilka{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+}
+.cont{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.down_header{
+    width: 100%;
+    height: 66vh;
+}
+.down_nav{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
