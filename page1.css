@@ -1189,19 +1189,23 @@ footer.down{
     width: 100%;
     display: flex;
     justify-content: center;
+    height: 110vh;
 }
 .left_section_down{
-    width: 58%;
+    width: 60%;
     display: flex;
     justify-content: center;
+    height: 47vh;
 }
 .left_container_down{
-        width: 100%;
+
+    width: 70%;
     display: flex;
     flex-direction: column;
     align-items: start;
     justify-content: space-around;
-    height: 55vh;
+    height: 48vh;
+    border-right: 1px solid grey;
 }
 .text_left_down p{
     font-size: 1.5rem;
@@ -1225,4 +1229,76 @@ footer.down{
 }
 .get_down_text p{
     color: #FFF;
+}
+.post_down{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 1.35;
+}
+.post_down {
+    color: grey;
+}
+.post_down_text p{
+    color: #FFF;
+}
+.navigashion_down{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+.navigashion_down ul{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    height: 10vh
+}
+.navigashion_down ul li {
+    list-style: none;
+}
+.right_down{
+    width: 50%;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+}
+.right_down_container{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50vh;
+}
+.one_ssilka{
+    width: 10vw;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-between;
+    height: 50vh;
+    line-height: 3;
+}
+.one_ssilka ul{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    height: 87vh;
+    flex-direction: column;
+}
+.two_ssilka{
+    width: 10vw;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: end;
+    height: 47vh;
+}
+.two_ssilka ul{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    height: 32vh;
+    flex-direction: column;
 }
