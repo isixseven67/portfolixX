@@ -1739,8 +1739,9 @@ footer.down {
     }
     .btn_two{
         display: flex;
-        align-items: center;
-        width: 36vw;
+        width: 30vw;
+        height: 8vh;
+        align-items: end;
     }
     .button_two button{
         width: 35vw;
@@ -1940,7 +1941,7 @@ footer.down {
         display: flex;
         justify-content: center;
         align-items: center;
-        height: 140vh;
+        height: 100vh;
     }
     .section_eleven{
         width: 100%;
@@ -1995,5 +1996,377 @@ footer.down {
         display: flex;
         justify-content: start;
         align-items: center;
+    }
+    section.eight{
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        height: 100vh;
+    }
+    .section_eight{
+        width: 100%;
+        display: flex;
+        height: 100%;
+    }
+    .container_eight{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        background-color: black;
+        border-radius: 24px;
+        height: 40%;
+    }
+    .img_eight{
+        width: 44%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .img_eight img{
+        border-radius: 24px;
+        height: 40vh;
+    }
+    .right_eight_part{
+        width: 37vw;
+        display: flex;
+        justify-content: space-between;
+        height: 40vh;
+    }
+    .container_eight_part{
+        width: 100%;
+        display: flex;
+        height: 40vh;
+        flex-direction: column;
+    }
+    .text_eight{
+        font-size: 1rem;
+        color: #FFF;
+        width: 32vw;
+    }
+    .text_grey_eight{
+        color: rgba(138, 138, 138, 1);
+        width: 49vw;
+        font-size: 1rem;
+        height: 12vh;
+
+    }
+    .btn_two{
+        display: flex;
+        width: 34vw;
+        height: 60vh;
+        align-items: end;
+    }
+    .btn_two button{
+        width: 32vw;
+        border-radius: 200px;
+        border: none;
+        height: 7vh;
+        background-color: rgba(60, 60, 60, 1);
+        color: #FFF;
+        font-size: 1.25rem;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        cursor: pointer;
+    }
+    section.nine{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        height: 300vh;
+    }
+    .section_nine{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        height: 100vh;
+    }
+    .container_nine{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 105vh;
+        align-items: center;
+    }
+    .section_up_nine{
+        width: 84%;
+        display: flex;
+        justify-content: center;
+    }
+    .container_up_nine{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+    .text_nine{
+        font-size: 1rem;
+        font-weight: 700;
+        width: 45vw;
+    }
+    .right_nine{
+        font-size: 1.125rem;
+        font-weight: 900;
+        display: flex;
+        justify-content: end;
+        width: 90vw;
+    }
+    .right_nine p{
+        width: 84%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .cartochki{
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        height: 230vh;
+        align-items: center;
+    }
+    .container_cartochki{
+        width: 90%;
+        display: flex;
+        justify-content: space-around;
+        height: 228vh;
+        flex-direction: column;
+    }
+    .one_link,
+    .two_link,
+    .three_link{
+        width: 90vw;
+        height: 70vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .container_link{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 70vh;
+    }
+    .photo_link{
+        background-image: url(./assets/page1/телефончики.png);
+        background-repeat: no-repeat;
+        width: 100vw;
+        height: 44vh;
+        background-color: rgba(250, 250, 250, 1);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 24px;
+    }
+    .photo_link_two{
+        background-image: url(./assets/page1/часики.png);
+        background-repeat: no-repeat;
+        width: 100vw;
+        height: 44vh;
+        background-color: rgba(250, 250, 250, 1);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 24px;
+    }
+    .photo_link_three{
+        background-image: url(./assets/page1/телик.png);
+        background-repeat: no-repeat;
+        width: 100vw;
+        height: 44vh;
+        background-color: rgba(250, 250, 250, 1);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 24px;
+    }
+    .cartochki button{
+        width: 27vw;
+        height: 5vh;
+        border: 1px solid grey;
+        border-radius: 23px;
+        position: relative;
+        left: 120px;
+        top: -100px;
+        background-color: #FFF;
+        color: #1e1e24;
+    }
+    .text_link{
+        width: 78vw;
+    }
+    .text_link p{
+        font-size: 1.125rem;
+        color: rgba(138, 138, 138, 1);
+        width: 80vw;
+        height: 13vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    footer.down{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        background-color: #0d0d12;
+        color: #FFF;
+        height: 300vh;
+    }
+    .section_down{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    .container_down{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .up_down{
+        width: 100%;
+        height: 65vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .container_up_down{
+        width: 90%;
+        display: flex;
+        align-items: center;
+        height: 20vh;
+    }
+    .text_down{
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        width: 60vw;
+        flex-direction: column;
+    }
+    .title_down{
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+    .title_down span{
+        font-size: 1.5rem;
+        font-weight: 900;
+        display: flex;
+        justify-content: center;
+        width: 32vw;
+    }
+    .btn_two{
+        display: flex;
+        width: 34vw;
+        height: 10vh;
+        align-items: end;
+    }
+    .center_center{
+        width: 100%;
+        height: 200vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-top: 1px solid rgba(72, 73, 73, 1);
+        border-bottom: 1px solid rgba(72, 73, 73, 1);
+    }
+    .center_inner{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 5%;
+        flex-direction: column;
+    }
+    .left_section_down{
+        width: 90%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+    .left_container_down{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 22px;
+        border: none;
+    }
+    .jojo{
+        width: 95%;
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+        font-size: 1rem;
+    }
+    .get_down{
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        width: 57vw;
+    }
+    .post_down{
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        width: 57vw;
+    }
+    .navigashion_down{
+        width: 100%;
+        display: flex;
+        gap: 24px;
+    }
+    .right_down{
+        width: 90%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+    .right_down_container{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        gap: 4%;
+    }
+    .down_header{
+        width: 100%;
+        height: 14vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .down_nav{
+        width: 94%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .text_down_header{
+        width: 27vw;
+        font-size: 1rem;
+    }
+    .right_text_down{
+        display: flex;
+        align-items: center;
+        gap: 2px;
+        font-size: 0.4rem;
+        color: rgba(138, 138, 138, 1);
+        width: 58vw;
+        font-weight: 900;
+    }
+    .one_ssilka,
+    .two_ssilka,
+    .three_ssilka{
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        width: 45vw;
+    }
+    .img_down_ssilka{
+        display: flex;
+        align-items: center;
+        width: 35vw;
+        
     }
 }
