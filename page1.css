@@ -1823,4 +1823,177 @@ footer.down {
         align-items: center;
         display: none;
     }
+    section.six{
+        width: 100vw;
+        height: 265vh;
+        display: flex;
+        justify-content: center;
+    }
+    .section_six{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        height: 100%;
+    }
+    .container_six{
+        width: 90%;
+        height: 290vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+    }
+    .up_six{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    .up_six p{
+        font-size: 2rem;
+        font-weight: 600;
+        width: 100vw;
+        height: 23vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .card_six{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+    }
+    .container_card{
+        width: 105%;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        height: 260vh;
+    }
+    .one_card {
+        width: 90vw;
+        height: 80vh;
+        background-color: #000;
+        border-radius: 24px;
+        border: none;
+    }
+    .two_card{
+        width: 90vw;
+        height: 80vh;
+        border-radius: 24px;
+        border-radius: 1px solid grey;
+    }
+    .down_section_card_one,
+    .down_section_card_two{
+        width: 85%;
+        display: flex;
+    }
+    .down_container_card_one,
+    .down_container_card_two{
+        width: 45%;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        height: 30vh;
+        align-items: center;
+    }
+    .down_container_card_one ul,
+    .down_container_card_two ul{
+        width: 20vw;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        height: 30vh;
+        list-style: none;
+        align-items: start;
+    }
+    .down_container_card_one ul li,
+    .down_container_card_two ul li{
+        width: 65vw;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        border-bottom: 1px solid grey;
+        font-size: 1.125rem;
+    }
+    .down_button_card{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        height: 31vh;
+        align-items: end;
+    }
+    .down_container_card_button{
+        width: 100%;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+    .text_container_down{
+        width: 70%;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+    section.eleven{
+        width: 99vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 140vh;
+    }
+    .section_eleven{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        height: 160vh;
+        align-items: center;
+    }
+    .left_eleven{
+        width: 25%;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        height: 40vh;
+        display: none;
+    }
+    .right_eleven{
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 40vh;
+        border: 1px solid rgba(138, 138, 138, 1);
+        border-radius: 24px;
+    }
+    .container_right_eleven{
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: space-between;
+        height: 35vh;
+    }
+    .text_eleven{
+        width: 90vw;
+    }
+    .down_container_eleven{
+        width: 60%;
+        display: flex;
+        justify-content: space-between;
+    }
+    .PYTHON{
+        width: 30vw;
+        height: 10vh;
+    }
+    .PYTHON p{
+        font-size: 1.125rem;
+        font-weight: 400;
+        width: 53vw;
+        color: rgba(138, 138, 138, 1);
+        height: 10vh;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+    }
 }
