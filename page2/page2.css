@@ -1,0 +1,121 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+header{
+    width: 99vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav{
+    width: 85%;
+    display: flex;
+    justify-content: center;
+    background-color: rgba(228, 228, 228, 1);
+    border: 1px solid rgba(239, 239, 239, 1);
+    border-radius: 9px;
+    height: 8vh;
+}
+
+.center_nav{
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.center_nav p {
+    width: 80vw;
+    display: flex;
+    justify-content: end;
+    color: rgba(138, 138, 138, 1);
+}
+.center_nav input{
+    text-align: center;
+    width: 5vw;
+    border: none;
+    font-size: 1.25rem;
+    background-color: rgba(228, 228, 228, 1);
+    color: rgba(138, 138, 138, 1);;
+}
+
+
+.center_nav button{
+    width: 2vw;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:none;
+    background-color: rgba(228, 228, 228, 1);
+}
+.center_nav img{
+    width: 25px;
+}
+.text{
+    width: 70vw;
+}
+.text p {
+    width: 5vw;
+    display: flex;
+    justify-content: start;
+    color: black;
+    font-weight: 900;
+}
+
+section.one{
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    height: 80vh;
+}
+.section_one{
+    width: 99vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../assets/page2/втораястраницабэк.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.container_one{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+.center{
+width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.container_center{
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    height: 52vh;
+    justify-content: space-between;
+}
+.text_paragraph{
+    font-size: 1.5rem;
+    color: rgba(138, 138, 138, 1);
+    height: 20vh;
+}
+.text_bold{
+    font-size: 5.5rem;
+    width: 45vw;
+    height: 45vh;
+    font-weight: 900;
+}
+.text_down{
+    font-size: 1.125rem;
+    color: rgba(138, 138, 138, 1);
+    width: 30vw;
+}
