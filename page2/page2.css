@@ -68,7 +68,7 @@ nav{
 }
 
 section.one{
-    width: 100vw;
+    width: 99vw;
     display: flex;
     justify-content: center;
     height: 80vh;
@@ -118,4 +118,146 @@ width: 100%;
     font-size: 1.125rem;
     color: rgba(138, 138, 138, 1);
     width: 30vw;
+}
+section.five{
+    width: 99vw;
+    display: flex;
+    justify-content: center;
+    height: 50vh;
+    align-items: center;
+    text-align: center;
+}
+
+.section_five{
+    width: 85%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+}
+.container_five{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: 10vh;
+}
+
+.text_five {
+    width: 100%;
+    color: rgba(138, 138, 138, 1);
+    height: 6vh;
+}
+@media (min-width: 400px) and (max-width: 600px) {
+    header {
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        height: 20vh;
+    }
+    nav{
+        width: 95%;
+        display: flex;
+        justify-content: center;
+        background-color: rgba(228, 228, 228, 1);
+        border: 1px solid rgba(239, 239, 239, 1);
+        border-radius: 9px;
+        height: 8vh;
+    }
+    .center_nav{
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .text{
+        width: 45vw;
+    }
+    .text p{
+        width: 25vw;
+        display: flex;
+        justify-content: start;
+        color: black;
+        font-weight: 900;
+    }
+    .center_nav input{
+        text-align: center;
+        width: 15vw;
+        border: none;
+        font-size: 1.25rem;
+        background-color: rgba(228, 228, 228, 1);
+        color: rgba(138, 138, 138, 1);
+    }
+    .center_nav button{
+        width: 10vw;
+        height: 6vh;
+        display: flex;
+        justify-content: center;
+        align-items: end;
+        border: none;
+        background-color: rgba(228, 228, 228, 1);
+    }
+    section.one{
+        width: 100vw;
+        height: 60vh;
+        display: flex;
+        justify-content: center;
+    }
+    .section_one{
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-image: url(../assets/page2/втораястраницабэк.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 23vh;
+    }
+    .container_one{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 95%;
+    }
+    .center{
+        width: 50%;
+        display: flex;
+        justify-content: center;
+        height: 25vh;
+    }
+    .container_center{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: 48vh;
+        justify-content: space-between;
+    }
+    .text_paragraph{
+        font-size: 1rem;
+        color: rgba(138, 138, 138, 1);
+        height: 20vh;
+    }
+    .text_bold{
+        font-size: 1.5rem;
+        width: 45vw;
+        height: 45vh;
+        font-weight: 900;
+    }
+    .text_down{
+        font-size: 1.125rem;
+        color: rgba(138, 138, 138, 1);
+        width: 56vw;
+    }
+    section.five{
+        width: 99vw;
+        display: flex;
+        justify-content: center;
+        height: 50vh;
+        align-items: center;
+        text-align: center;
+        display: none;
+        
+    }
 }
