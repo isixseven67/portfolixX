@@ -533,6 +533,48 @@ section.six {
     font-size: 1rem;
     color: #6b6b70;
 }
+
+.button_two_six {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    height: 15%;
+    align-items: center;
+}
+.container_button_two_six{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.btn_six{
+    width: 11vw;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.btn_six button{
+    width: 27vw;
+    border-radius: 200px;
+    border: none;
+    height: 5vh;
+    background-color: black;
+    color: #FFF;
+    font-size: 1.25rem;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.down_arrow_six{
+    width: 10vw;
+    display: flex;
+    justify-content: space-around;
+}
+.down_arrow_six p{
+    font-size: 1.125rem;
+}
 @media (min-width: 400px) and (max-width: 600px) {
     header {
         width: 100vw;
