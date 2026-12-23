@@ -607,8 +607,168 @@ section.four{
     font-size: 1.125rem;
 }
 
+.services_section {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+}
+
+.services_container {
+    width: 85%;
+    height: 88%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px; 
+}
+
+.services_left {
+    width: 32%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 24px; 
+}
+
+.services_title {
+    font-size: 4rem;
+    font-weight: 600;
+    color: #000;
+    line-height: 1.05;
+}
+
+.services_description {
+    font-size: 1rem;
+    color: #8a8a8a;
+    line-height: 1.6;
+    width: 90%;
+}
+
+.services_link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1rem;
+    color: #000;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.link_icon {
+    font-size: 1.2rem;
+}
+
+.services_right {
+    width: 60%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.service_card {
+    width: 100%;
+    height: 31%;
+    border-radius: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card_inner {
+    width: 90%;
+    height: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.service_card_dark {
+    background-color: #0a0a0a;
+}
+
+.service_card_light {
+    background-color: #fff;
+    border: 1px solid #e5e5e5;
+}
 
 
+.service_card_left {
+    width: 42%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.service_card_title {
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.service_card_dark .service_card_title { color: #fff; }
+.service_card_light .service_card_title { color: #000; }
+
+.service_card_icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.service_card_icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.service_card_right {
+    width: 52%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.service_list {
+    width: 100%;
+    height: 100%;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.service_list li {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    font-size: 1.125rem;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.service_list li:last-child {
+    border-bottom: none;
+}
+
+.service_card_dark .service_list li {
+    color: #fff;
+    border-bottom-color: rgba(255, 255, 255, 0.15);
+}
+
+.service_card_light .service_list li {
+    color: #8a8a8a;
+    border-bottom-color: #e5e5e5;
+}
 
 
 
@@ -1025,7 +1185,7 @@ section.four{
     }
     section.four{
         width: 95vw;
-        height: 200vh;
+        height: 300vh;
         display: flex;
         justify-content: center;
     }
@@ -1071,5 +1231,56 @@ section.four{
         width: 40vw;
         display: flex;
         justify-content: space-around;
+    }
+    .services_section{
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #fff;
+    }
+    .services_container{
+        width: 99%;
+        height: 230%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: column;
+    }
+    .services_left{
+        width: 92%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 24px;
+    }
+    .services_title{
+        font-size: 5rem;
+        font-weight: 600;
+        color: #000;
+        line-height: 1.05;
+    }
+    .services_right{
+        width: 98%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 24px;
+    }
+    .service_card{
+        width: 100%;
+        height: 31%;
+        border-radius: 24px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .service_card_title{
+        color: #000;
+        font-size: 1.125rem;
     }
 }
