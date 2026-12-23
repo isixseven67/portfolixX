@@ -771,15 +771,278 @@ section.four{
 }
 
 
+.contact_section {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+}
+
+
+.contact_wrapper {
+    width: 85%;
+    height: 80%;
+    background-color: #0d0d0d;
+    border-radius: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden; 
+}
+
+
+.contact_left {
+    width: 45%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 28px;
+}
+
+
+.contact_left_inner {
+    width: 80%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 28px;
+}
+
+.contact_icon {
+    width: 64px;
+    height: 64px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact_icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.contact_title {
+    font-size: 4.5rem;
+    font-weight: 600;
+    color: #fff;
+    line-height: 1.05;
+}
+
+.contact_description {
+    font-size: 1.1rem;
+    color: #8a8a8a;
+    line-height: 1.6;
+    width: 54%;
+}
+
+.contact_actions {
+    width: 56%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
 
 
 
+.contact_button_icon img {
+    width: 14px;
+    height: 14px;
+}
+
+.contact_email {
+    color: #fff;
+    font-size: 1.1rem;
+    text-decoration: none;
+    border-bottom: 1px solid #fff;
+}
+
+.contact_right {
+    width: 55%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact_collage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 0 32px 32px 0; 
+}
+
+.contact_actions button.contact_button{
+    background-color: black;
+    color: #FFF;
+    border-radius: 200px;
+    border: 1px solid #FFF;
+    width: 8vw;
+    height: 5vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
 
 
 
+.testimonials_section {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+}
+
+.testimonials_container {
+    width: 92%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 60px; 
+}
 
 
+.testimonials_title {
+    font-size: 3.5rem;
+    font-weight: 600;
+    color: #000;
+    text-align: center;
+    line-height: 1.1;
+}
 
+
+.testimonials_grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+
+.t_card {
+    width: 100%;
+    background-color: #fff;
+    border: 1px solid #ececec;
+    border-radius: 20px;
+    display: flex;          
+    justify-content: center;
+    align-items: center;
+}
+
+
+.t_card_inner {
+    width: 86%;
+    height: 86%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 22px;             
+}
+
+
+.t_card_header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.t_user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.t_avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.t_user_info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.t_name {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #000;
+}
+
+.t_handle {
+    font-size: 0.9rem;
+    color: #8a8a8a;
+}
+
+
+.t_x {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    object-fit: contain;
+}
+
+.t_quote {
+    font-size: 1rem;
+    color: #8a8a8a;
+    line-height: 1.6;
+}
+
+
+.button_two_six {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    height: 15%;
+    align-items: center;
+}
+.container_button_two_six{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.btn_six{
+    width: 11vw;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.btn_six button{
+    width: 27vw;
+    border-radius: 200px;
+    border: 1px solid grey;
+    height: 5vh;
+    background-color: black;
+    color: #FFF;
+    font-size: 1.25rem;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.down_arrow_six{
+    width: 10vw;
+    display: flex;
+    justify-content: space-around;
+}
+.down_arrow_six p{
+    font-size: 1.125rem;
 
 
 
@@ -1282,5 +1545,78 @@ section.four{
     .service_card_title{
         color: #000;
         font-size: 1.125rem;
+    }
+    
+
+    .contact_section {
+        height: auto;
+        min-height: 250vh;
+        align-items: center;
+        justify-content: center;
+    }
+
+    
+    .contact_wrapper {
+        flex-direction: column;
+        width: 92%;
+        height: auto;
+        border-radius: 20px;     
+        justify-content: center;
+        gap: 24px;                  
+    }
+
+    
+    .contact_left {
+        width: 100%;
+        height: auto;
+        border: 28px solid #0d0d0d;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .contact_icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .contact_title {
+        font-size: 2.3rem;
+        line-height: 1.1;
+    }
+
+    .contact_description {
+        font-size: 0.95rem;
+        width: 100%;
+        line-height: 1.5;
+    }
+
+    
+    .contact_actions {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+   
+    .contact_actions button.contact_button {
+        width: auto;
+        height: 46px;
+        font-size: 1rem;
+    }
+
+    .contact_email {
+        font-size: 0.95rem;
+    }
+
+    
+    .contact_right {
+        width: 100%;
+        height: 220px;
+    }
+
+    .contact_collage {
+        border-radius: 0;           
+        object-position: center;    
     }
 }
