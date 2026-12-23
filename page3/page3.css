@@ -1232,7 +1232,239 @@ section.four{
     color: #8a8a8a;
 }
 
+footer.down  {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: #0d0d12;
+    color: #FFF;
+}
 
+.section_down {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.container_down {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.up_down {
+    width: 100%;
+    height: 24vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container_up_down {
+    width: 85%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.text_down {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+}
+.title_down {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.title_down img {
+    width: 40px;
+}
+.title_down span {
+    font-size: 2.5rem;
+    font-weight: 900;
+}
+.email span {
+    font-size: 1rem;
+    color: #cfcfd4;
+}
+.btn_two {
+    display: flex;
+    align-items: center;
+}
+.btn_box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 140px;
+    height: 48px;
+    background-color: #1c1c22;
+    border: 1px solid #2c2c34;
+    border-radius: 999px;
+    color: #FFF;
+}
+
+.center_center {
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid rgba(72, 73, 73, 1);
+    border-bottom: 1px solid rgba(72, 73, 73, 1);
+}
+.center_inner {
+    width: 85%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+}
+.left_section_down {
+    width: 45%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.left_container_down {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 22px;
+    border-right: 1px solid rgba(72, 73, 73, 1);
+}
+.img_down img {
+    width: 56px;
+}
+.text_left_down span {
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+.grey_text_down {
+    width: 60%;
+    color: rgba(138, 138, 138, 1);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+.jojo {
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    font-size: 1rem;
+}
+.get_down,
+.post_down {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.grey {
+    color: rgba(138, 138, 138, 1);
+}
+.get_down_text span,
+.post_down_text span {
+    color: #FFF;
+}
+.navigashion_down {
+    width: 70%;
+    display: flex;
+    gap: 24px;
+}
+.navigashion_down a {
+    color: #FFF;
+    text-decoration: underline;
+}
+
+.right_down {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.right_down_container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 4%;
+}
+.one_ssilka,
+.two_ssilka,
+.three_ssilka {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.ssilka_head span {
+    color: rgba(138, 138, 138, 1);
+    font-size: 1.2rem;
+    line-height: 1.4;
+}
+.ssilka_list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.ssilka_list a {
+    color: #FFF;
+    text-decoration: none;
+}
+.img_down_ssilka {
+    display: flex;
+    align-items: center;
+}
+.cont {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.cont img {
+    width: 22px;
+}
+.cont span {
+    color: #FFF;
+}
+.down_header {
+    width: 100%;
+    height: 14vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.down_nav {
+    width: 85%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo_down {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.img_down_header img {
+    width: 26px;
+}
+.text_down_header span {
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+.right_text_down {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.9rem;
+    color: rgba(138, 138, 138, 1);
+}
+.right_text_down .white {
+    color: #FFF;
+}
+.right_text_down .sep {
+    color: rgba(72, 73, 73, 1);
+}
 
 @media (min-width: 400px) and (max-width: 600px) {
     header {
@@ -1805,5 +2037,300 @@ section.four{
     .contact_collage {
         border-radius: 0;           
         object-position: center;    
+    }
+    .testimonials_grid{
+        width: 100%;
+        gap: 24px;
+        flex-direction: column;
+        display: flex;
+    }
+    .blog_container{
+        width: 100%;
+        height: 220vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 40px;
+    }
+    .blog_grid{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        height: 87vh;
+    }
+    .blog_card{
+        width: 100%;
+        background-color: #fff;
+        border: 1px solid #ececec;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 25vh;
+    }
+     footer.down{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        background-color: #0d0d12;
+        color: #FFF;
+        height: 300vh;
+    }
+    .section_down{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    .container_down{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .up_down{
+        width: 100%;
+        height: 65vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .container_up_down{
+        width: 90%;
+        display: flex;
+        align-items: center;
+        height: 20vh;
+    }
+    .text_down{
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        width: 60vw;
+        flex-direction: column;
+    }
+    .title_down{
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+    .title_down span{
+        font-size: 1.5rem;
+        font-weight: 900;
+        display: flex;
+        justify-content: center;
+        width: 32vw;
+    }
+    .btn_two{
+        display: flex;
+        width: 34vw;
+        height: 10vh;
+        align-items: end;
+    }
+    .center_center{
+        width: 100%;
+        height: 200vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-top: 1px solid rgba(72, 73, 73, 1);
+        border-bottom: 1px solid rgba(72, 73, 73, 1);
+    }
+    .center_inner{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 5%;
+        flex-direction: column;
+    }
+    .left_section_down{
+        width: 90%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+    .left_container_down{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 22px;
+        border: none;
+    }
+    .jojo{
+        width: 95%;
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+        font-size: 1rem;
+    }
+    .get_down{
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        width: 57vw;
+    }
+    .post_down{
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        width: 57vw;
+    }
+    .navigashion_down{
+        width: 100%;
+        display: flex;
+        gap: 24px;
+    }
+    .right_down{
+        width: 90%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+    .right_down_container{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        gap: 4%;
+    }
+    .down_header{
+        width: 100%;
+        height: 14vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .down_nav{
+        width: 94%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .text_down_header{
+        width: 27vw;
+        font-size: 1rem;
+    }
+    .right_text_down{
+        display: flex;
+        align-items: center;
+        gap: 2px;
+        font-size: 0.4rem;
+        color: rgba(138, 138, 138, 1);
+        width: 58vw;
+        font-weight: 900;
+    }
+    .one_ssilka,
+    .two_ssilka,
+    .three_ssilka{
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        width: 45vw;
+    }
+    .img_down_ssilka{
+        display: flex;
+        align-items: center;
+        width: 35vw;
+        
+    }
+    section.end_end{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        height: 445vh;
+    }
+    .section_end_end{
+        width: 85%;
+        display: flex;
+        justify-content: center;
+        height: 90%;
+        align-items: end;
+    }
+    .container_end_end{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        height: 290vh;
+    }
+    .up_end{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        height: 140vh;
+    }
+    .container_end{
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        font-size: 4rem;
+        align-items: center;
+    }
+    .picture{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    .container_picture{
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        flex-direction: column;
+        height: 240vh;
+    }
+    .left_picture{
+        width: 58vw;
+    }
+    .container_left_picture{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 90vh;
+    }
+    .center_photo_pictures{
+        width: 58vw;
+        height: 40vh;
+    }
+    .center_photo_pictures img{
+     width: 100%;
+    }
+    .right_picture{
+        width: 58vw;
+    }
+    .container_right_picture{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 90vh;
+    }
+    .down_navsection{
+        width: 100%;
+        height: 40vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .container_down_navsection{
+        width: 89%;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        height: 15vh;
+    }
+    .container_down_navsection p {
+        width: 40vw;
+    }
+    .container_down_navsection ul {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+
+    }
+    .container_down_navsection ul li {
+        list-style: none;
     }
 }
