@@ -970,7 +970,7 @@ section.end_end{
     display: flex;
     justify-content: space-around;
 }
-.container_down_navsection ul li a {
+.container_down_navsection ul li {
     list-style: none;
 }
 footer.down {

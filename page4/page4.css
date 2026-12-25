@@ -191,14 +191,14 @@ section.two{
     height: 100%;
 }
 .container_two{
-    width: 90%;
+    width: 60%;
     display: flex;
     justify-content: space-around;
     height: 100%;
     align-items: center;
 }
 .right_two{
-    width: 67vw;
+    width: 28vw;
     height: 166vh;
     display: flex;
     justify-content: center;
@@ -461,5 +461,36 @@ section.two{
     }
     section.five{
         display: none;
+    }
+    section.two{
+        width: 99vw;
+        display: flex;
+        justify-content: center;
+        height: 360vh;
+        align-items: center;
+    }
+    .container_two{
+        width: 98%;
+        display: flex;
+        justify-content: space-around;
+        height: 56%;
+        align-items: center;
+        flex-direction: column;
+    }
+    .right_two{
+        width: 80vw;
+        height: 166vh;
+        display: flex;
+        justify-content: center;
+    }
+    .lorem{
+        color: grey;
+        width: 70vw;
+    }
+    .space{
+        width: 40vw;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
     }
 }
